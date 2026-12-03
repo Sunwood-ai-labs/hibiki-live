@@ -1,0 +1,6 @@
+{
+  "name": "Hibiki Live",
+  "description": "Gemini Live APIによるリアルタイム双方向音声・カメラ・画面共有マルチモーダル対話スタジオ",
+  "requestFramePermissions": ["microphone", "camera", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
