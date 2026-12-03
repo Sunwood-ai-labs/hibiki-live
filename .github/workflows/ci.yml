@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install app dependencies
+        run: npm install --legacy-peer-deps
+
+      - name: Typecheck app
+        run: npm run lint
+
+      - name: Build app
+        run: npm run build
+
+      - name: Install docs dependencies
+        working-directory: docs
+        run: npm install
+
+      - name: Build VitePress docs
+        working-directory: docs
+        run: npm run docs:build
