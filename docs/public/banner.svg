@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050B14"/>
+      <stop offset="55%" stop-color="#0A192F"/>
+      <stop offset="100%" stop-color="#071324"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E3A5F" stroke-width="1" opacity="0.28"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <path d="M28 56V28H56M1144 28H1172V56M28 264V292H56M1144 292H1172V264" stroke="#00E5FF" stroke-width="3" stroke-linecap="square" opacity="0.8"/>
+
+  <g transform="translate(170, 160)">
+    <circle r="86" stroke="#00E5FF" stroke-width="3" stroke-dasharray="42 14 18 14" opacity="0.85"/>
+    <circle r="64" stroke="#38BDF8" stroke-width="2" stroke-dasharray="24 10" opacity="0.7"/>
+    <circle r="42" fill="#0C2136" stroke="#00E5FF" stroke-width="3"/>
+    <rect x="-20" y="-12" width="6" height="24" rx="3" fill="#00E5FF"/>
+    <rect x="-9" y="-24" width="6" height="48" rx="3" fill="#F59E0B"/>
+    <rect x="2" y="-18" width="6" height="36" rx="3" fill="#00E5FF"/>
+    <rect x="13" y="-10" width="6" height="20" rx="3" fill="#38BDF8"/>
+    <circle cx="0" cy="-86" r="4.5" fill="#F59E0B"/>
+    <circle cx="86" cy="0" r="4.5" fill="#00E5FF"/>
+    <circle cx="0" cy="86" r="4.5" fill="#00E5FF"/>
+    <circle cx="-86" cy="0" r="4.5" fill="#38BDF8"/>
+  </g>
+
+  <text x="310" y="132" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="60" font-weight="700" letter-spacing="2">Hibiki Live</text>
+  <text x="312" y="176" fill="#7DD3FC" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="24" font-weight="500">Holographic HUD for Gemini Live Multimodal Studio</text>
+
+  <g transform="translate(312, 206)">
+    <rect x="0" y="0" width="176" height="36" rx="8" fill="#0C2136" stroke="#00E5FF" stroke-width="1.5"/>
+    <text x="88" y="23" text-anchor="middle" fill="#E0F2FE" font-family="Consolas, monospace" font-size="14">PCM 16kHz / 24kHz</text>
+
+    <rect x="192" y="0" width="166" height="36" rx="8" fill="#0C2136" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="275" y="23" text-anchor="middle" fill="#E0F2FE" font-family="Consolas, monospace" font-size="14">CAM &amp; SCREEN</text>
+
+    <rect x="374" y="0" width="186" height="36" rx="8" fill="#1F1A0D" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="467" y="23" text-anchor="middle" fill="#FDE68A" font-family="Consolas, monospace" font-size="14">LIVE TRANSCRIPT</text>
+  </g>
+</svg>
